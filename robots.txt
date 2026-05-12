@@ -1,0 +1,3 @@
+# Helmstack is currently invite-only. Do not index until public launch.
+User-agent: *
+Disallow: /
